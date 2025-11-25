@@ -83,6 +83,7 @@ StyleCopReport.xml
 *.pgc
 *.pgd
 *.rsp
+!say-hello.rsp
 *.sbr
 *.tlb
 *.tli

@@ -23,11 +23,15 @@
       "commandName": "Project",
       "commandLineArgs": "msg"
     },
+    "Msg with rsp file": {
+      "commandName": "Project",
+      "commandLineArgs": "\"@say-hello.rsp\""
+    },
     "[suggerst]": {
       "commandName": "Project",
       "commandLineArgs": "[suggest]"
     },
-    "msg [diagram]": {
+    "Msg [diagram]": {
       "commandName": "Project",
       "commandLineArgs": "[diagram] msg \"Hello\""
     },
