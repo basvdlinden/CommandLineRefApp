@@ -1,0 +1,43 @@
+{
+  "profiles": {
+    "Blank": {
+      "commandName": "Project"
+    },
+    "Read Help": {
+      "commandName": "Project",
+      "commandLineArgs": "read --help"
+    },
+    "Msg Help": {
+      "commandName": "Project",
+      "commandLineArgs": "msg --help"
+    },
+    "Read": {
+      "commandName": "Project",
+      "commandLineArgs": "read message.txt"
+    },
+    "Msg Hello": {
+      "commandName": "Project",
+      "commandLineArgs": "msg Hello"
+    },
+    "Stdin -> Msg": {
+      "commandName": "Project",
+      "commandLineArgs": "msg"
+    },
+    "[suggerst]": {
+      "commandName": "Project",
+      "commandLineArgs": "[suggest]"
+    },
+    "msg [diagram]": {
+      "commandName": "Project",
+      "commandLineArgs": "[diagram] msg \"Hello\""
+    },
+    "InvalidCommand": {
+      "commandName": "Project",
+      "commandLineArgs": "nonexisting"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": "Ubuntu"
+    }
+  }
+}
