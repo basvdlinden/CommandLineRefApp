@@ -1,5 +1,9 @@
 {
   "profiles": {
+    "VSCode Default": {
+      "commandName": "Project",
+      "commandLineArgs": "msg Hello"
+    },
     "Blank": {
       "commandName": "Project"
     },
@@ -41,7 +45,7 @@
     },
     "WSL": {
       "commandName": "WSL2",
-      "distributionName": "Ubuntu"
+      "distributionName": "Ubuntu-22.04"
     }
   }
 }
