@@ -2,7 +2,7 @@
 
 namespace CommandLineRefApp.CommandLine.CommandFactory;
 
-internal class FileReader (IFileReaderAction fileRederCommand)
+internal class FileReader (IFileReaderAction fileReaderCommand)
 {
     public Command Compose()
     { 
@@ -25,7 +25,7 @@ internal class FileReader (IFileReaderAction fileRederCommand)
         {
             bool verbose = parseResult.GetValue(verboseOption);
             FileInfo file = parseResult.GetRequiredValue(fileArgument);
-            return fileRederCommand.ReadFile(file, verbose, ct);
+            return fileReaderCommand.ReadFile(file, verbose, ct);
         });
         return readCommand;
     }

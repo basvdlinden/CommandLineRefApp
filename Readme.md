@@ -1,4 +1,4 @@
-﻿# Commandline reference application
+﻿# CommandLine reference application
 
 This is a reference application demonstrating how to structure a command-line application using [System.CommandLine](https://learn.microsoft.com/en-us/dotnet/standard/commandline/) library.
 
@@ -69,7 +69,7 @@ Namespace structure:
         |_CommandFactory_|
 ```
 
-## Powershell CLI examples
+## PowerShell CLI examples
 
 ### Help
 Get help on root command:
@@ -87,7 +87,7 @@ Options:
 
 Commands:
   read <file>    Reads a file and displays its content on the console.
-  msg <message>  Displays message on the console. (Use stdin when message is omited)
+  msg <message>  Displays message on the console. (Use stdin when message is omitted)
 ```
 
 ### Version
@@ -167,7 +167,7 @@ Get help on `msg` command:
 ```ps1
 > .\display.exe msg --help
 Description:
-  Displays message on the console. (Use stdin when message is omited)
+  Displays message on the console. (Use stdin when message is omitted)
 
 Usage:
   display msg [<message>] [options]
@@ -207,14 +207,14 @@ big
 small
 ... help ...
 ```
-`msg` command without `<message>` argument. Each line read form Stdin is displays as message in the console. Next example ridirects a string to stdin:
+`msg` command without `<message>` argument. Each line read form Stdin is displays as message in the console. Next example redirects a string to stdin:
 ```ps1
 > "Hi`nHello World!`nGoodbye" | .\display.exe msg --size small
 Hi
 Hello World!
 Goodbye
 ```
-`msg` command without `<message>` argument. Each line read form Stdin is displays as message in the console. Next example uses `Get-Content` to ridirect content of `message.txt` to stdin:
+`msg` command without `<message>` argument. Each line read form Stdin is displays as message in the console. Next example uses `Get-Content` to redirect content of `message.txt` to stdin:
 ```ps1
 > Get-Content message.txt | .\display.exe msg --size small
 Line 1

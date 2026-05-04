@@ -5,11 +5,11 @@ namespace CommandLineRefApp.CommandLine;
 internal class CommandLineFactory
 {
     public static RootCommand Compose(
-        IFileReaderAction fileRederCommand,
+        IFileReaderAction fileReaderCommand,
         IMessageAction messageCommandBig,
         IMessageAction messageCommandSmall)
     {
-        var fileReader = new CommandFactory.FileReader(fileRederCommand);
+        var fileReader = new CommandFactory.FileReader(fileReaderCommand);
         var message = new CommandFactory.Message(messageCommandBig, messageCommandSmall);
 
         return new("Sample app for System.CommandLine")

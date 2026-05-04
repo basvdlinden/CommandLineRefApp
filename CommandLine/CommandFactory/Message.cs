@@ -12,7 +12,7 @@ internal class Message(IMessageAction messageActionBig, IMessageAction messageAc
 
     public Command Compose()
     {
-        Command messageCommand = new("msg", "Displays message on the console. (Use stdin when message is omited)");
+        Command messageCommand = new("msg", "Displays message on the console. (Use stdin when message is omitted)");
 
         Argument<string> messageArgument = new("message")
         {
